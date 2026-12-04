@@ -5,7 +5,7 @@
   "tag": "v0.2-alpha",
   "releasedAt": "2026-12-04",
   "downloadUrl": "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.2-alpha/KromaPro_Alpha_v0.2.zip",
-  "sha256": "3c249a8659fe588501da9d94e1b81d60b8edb61a9f32ed1dab83e35f4bdbdf37",
+  "sha256": "331fa4b0081bf154021016f282b5e4d0d58119ca1562dd52883bf067fa886907",
   "minCorelMajor": 21,
   "notes": "KromaPro Alpha v0.2: Novo Kroma Hub em C# substituindo o menu Delta, Auto-Updater integrado com verificacao SHA-256, atalhos 1..6/0 e Kroma DTF embutido."
 }
