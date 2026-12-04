@@ -1,11 +1,11 @@
 {
   "product": "KromaPro",
   "channel": "alpha",
-  "version": "0.2.1",
-  "tag": "v0.2.1-alpha",
+  "version": "0.2.2",
+  "tag": "v0.2.2-alpha",
   "releasedAt": "2026-12-04",
-  "downloadUrl": "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.2.1-alpha/KromaPro_Alpha_v0.2.1.zip",
-  "sha256": "11875352be1e1ef2f01db8e2ca2e61d37e6e5297baf05d8682f6e087b8523d90",
+  "downloadUrl": "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.2.2-alpha/KromaPro_Alpha_v0.2.2.zip",
+  "sha256": "280ed79e587919a9d794802bb28cb60fda1256fc0404f54322a3d066f02f7bf6",
   "minCorelMajor": 21,
-  "notes": "Redesign completo do KromaPro Hub em Dark Studio Premium: novo logotipo geometrico K, Hero Card do Kroma DTF, grade 2 colunas com icones vetoriais e keycaps tateis."
+  "notes": "Otimizacao de abertura e fluidez: carregamento sob demanda (lazy-load) do Kroma DTF, zero polling COM em segundo plano e verificacao de update atrasada em 3s."
 }
