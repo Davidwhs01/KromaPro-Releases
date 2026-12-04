@@ -1,10 +1,10 @@
 {
     "product":  "KromaPro",
     "channel":  "alpha",
-    "version":  "0.2.3",
-    "tag":  "v0.2.3-alpha",
-    "released_at":  "2026-12-04T20:23:37Z",
-    "download_url":  "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.2.3-alpha/KromaPro_Alpha_v0.2.3.zip",
-    "sha256":  "0cc052df74842c1c66b0b9408519b3a810cf8c5bae180b696884d02c502b5023",
-    "notes":  "Corrige erro de argumento ao importar DTF Frequente, exportacao PNG/miniaturas e CreateSymbol em CorelDRAW 2019-2026+."
+    "version":  "0.2.4",
+    "tag":  "v0.2.4-alpha",
+    "releasedAt":  "2026-12-04T20:28:37Z",
+    "downloadUrl":  "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.2.4-alpha/KromaPro_Alpha_v0.2.4.zip",
+    "sha256":  "62eb83c6603f5b410cdec43c0a0b70be4e69c96b851e554e1b4fb963bd3cbb02",
+    "notes":  "Auto-updater funciona mesmo com CorelDRAW bloqueado no Firewall + correcao completa de Import DTF Frequente, PNG 300 DPI e miniaturas."
 }
