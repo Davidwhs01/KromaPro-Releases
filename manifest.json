@@ -1,0 +1,11 @@
+{
+  "product": "KromaPro",
+  "channel": "alpha",
+  "version": "0.1.0",
+  "tag": "v0.1-alpha",
+  "releasedAt": "2026-12-04",
+  "downloadUrl": "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.1-alpha/KromaPro_Alpha_v0.1.zip",
+  "sha256": "3c407b7afb96f83442b0b7f2892c6fed6eabf954850810fb989b36182bdb538f",
+  "minCorelMajor": 21,
+  "notes": "KromaPro Alpha v0.1: Kroma DTF multi-versao (CorelDRAW 2019-2026+) com MaxRects 2D, miniaturas GPU, Preflight DTF, Perfis de Bobina, PDF RIP + PNG 300 DPI Transparente e pacote legado Delta."
+}
