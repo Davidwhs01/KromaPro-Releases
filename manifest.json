@@ -1,11 +1,11 @@
 {
   "product": "KromaPro",
   "channel": "alpha",
-  "version": "0.1.0",
-  "tag": "v0.1-alpha",
+  "version": "0.2.0",
+  "tag": "v0.2-alpha",
   "releasedAt": "2026-12-04",
-  "downloadUrl": "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.1-alpha/KromaPro_Alpha_v0.1.zip",
-  "sha256": "3ac8265d05dbe8ddbe9eec6e5c010449ea8894f68803302042b6d8211615c29b",
+  "downloadUrl": "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.2-alpha/KromaPro_Alpha_v0.2.zip",
+  "sha256": "3c249a8659fe588501da9d94e1b81d60b8edb61a9f32ed1dab83e35f4bdbdf37",
   "minCorelMajor": 21,
-  "notes": "KromaPro Alpha v0.1: Kroma DTF multi-versao (CorelDRAW 2019-2026+) com MaxRects 2D, miniaturas GPU, Preflight DTF, Perfis de Bobina, PDF RIP + PNG 300 DPI Transparente e pacote legado Delta."
+  "notes": "KromaPro Alpha v0.2: Novo Kroma Hub em C# substituindo o menu Delta, Auto-Updater integrado com verificacao SHA-256, atalhos 1..6/0 e Kroma DTF embutido."
 }
