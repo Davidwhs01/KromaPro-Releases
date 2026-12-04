@@ -1,11 +1,10 @@
 {
-  "product": "KromaPro",
-  "channel": "alpha",
-  "version": "0.2.2",
-  "tag": "v0.2.2-alpha",
-  "releasedAt": "2026-12-04",
-  "downloadUrl": "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.2.2-alpha/KromaPro_Alpha_v0.2.2.zip",
-  "sha256": "280ed79e587919a9d794802bb28cb60fda1256fc0404f54322a3d066f02f7bf6",
-  "minCorelMajor": 21,
-  "notes": "Otimizacao de abertura e fluidez: carregamento sob demanda (lazy-load) do Kroma DTF, zero polling COM em segundo plano e verificacao de update atrasada em 3s."
+    "product":  "KromaPro",
+    "channel":  "alpha",
+    "version":  "0.2.3",
+    "tag":  "v0.2.3-alpha",
+    "released_at":  "2026-12-04T20:23:37Z",
+    "download_url":  "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.2.3-alpha/KromaPro_Alpha_v0.2.3.zip",
+    "sha256":  "0cc052df74842c1c66b0b9408519b3a810cf8c5bae180b696884d02c502b5023",
+    "notes":  "Corrige erro de argumento ao importar DTF Frequente, exportacao PNG/miniaturas e CreateSymbol em CorelDRAW 2019-2026+."
 }
