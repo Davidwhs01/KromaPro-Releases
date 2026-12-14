@@ -1,10 +1,10 @@
 {
     "product": "KromaPro",
     "channel": "alpha",
-    "version": "0.3.0",
-    "tag": "v0.3.0-alpha",
-    "releasedAt": "2026-12-14T13:43:54Z",
-    "downloadUrl": "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.3.0-alpha/KromaPro_Alpha_v0.3.0.zip",
-    "sha256": "d4d8a2e820f7c5292d3ef56176a2a00959191247859bd8af72e7dda20a926bef",
-    "notes": "DTF com grade de frequentes e encaixe por silhueta; separacao de cores rapida; Mockup com partes, moldes de sublimacao e curvas do tecido; Cores e Organizador; correcoes de atalho e de janelas."
+    "version": "0.3.1",
+    "tag": "v0.3.1-alpha",
+    "releasedAt": "2026-12-14T14:47:23Z",
+    "downloadUrl": "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.3.1-alpha/KromaPro_Alpha_v0.3.1.zip",
+    "sha256": "000eaa75c7c6dd6c2072f93ffcedf4fec0fa7341a51dfab5ea8629ce0c8614e2",
+    "notes": "Corrigido o Ctrl+1, que nao trazia o painel para a frente; botao Imprimir mockup (A4) na aba Ficha A4; previas do Mockup agora na pasta do KromaPro."
 }
