@@ -1,10 +1,10 @@
 {
-    "product":  "KromaPro",
-    "channel":  "alpha",
-    "version":  "0.2.4",
-    "tag":  "v0.2.4-alpha",
-    "releasedAt":  "2026-12-04T20:28:37Z",
-    "downloadUrl":  "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.2.4-alpha/KromaPro_Alpha_v0.2.4.zip",
-    "sha256":  "62eb83c6603f5b410cdec43c0a0b70be4e69c96b851e554e1b4fb963bd3cbb02",
-    "notes":  "Auto-updater funciona mesmo com CorelDRAW bloqueado no Firewall + correcao completa de Import DTF Frequente, PNG 300 DPI e miniaturas."
+    "product": "KromaPro",
+    "channel": "alpha",
+    "version": "0.3.0",
+    "tag": "v0.3.0-alpha",
+    "releasedAt": "2026-12-14T13:43:54Z",
+    "downloadUrl": "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.3.0-alpha/KromaPro_Alpha_v0.3.0.zip",
+    "sha256": "d4d8a2e820f7c5292d3ef56176a2a00959191247859bd8af72e7dda20a926bef",
+    "notes": "DTF com grade de frequentes e encaixe por silhueta; separacao de cores rapida; Mockup com partes, moldes de sublimacao e curvas do tecido; Cores e Organizador; correcoes de atalho e de janelas."
 }
