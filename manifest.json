@@ -1,10 +1,10 @@
 {
-    "product": "KromaPro",
-    "channel": "alpha",
-    "version": "0.3.1",
-    "tag": "v0.3.1-alpha",
-    "releasedAt": "2026-12-14T14:47:23Z",
-    "downloadUrl": "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.3.1-alpha/KromaPro_Alpha_v0.3.1.zip",
-    "sha256": "000eaa75c7c6dd6c2072f93ffcedf4fec0fa7341a51dfab5ea8629ce0c8614e2",
-    "notes": "Corrigido o Ctrl+1, que nao trazia o painel para a frente; botao Imprimir mockup (A4) na aba Ficha A4; previas do Mockup agora na pasta do KromaPro."
+    "product":  "KromaPro",
+    "channel":  "alpha",
+    "version":  "0.3.2",
+    "tag":  "v0.3.2-alpha",
+    "releasedAt":  "2026-12-17T13:46:58Z",
+    "downloadUrl":  "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.3.2-alpha/KromaPro_Alpha_v0.3.2.zip",
+    "sha256":  "dc8bf6145436963b3947eaa4e73b589b68d2b0e3c26a6dcc363d20506b5cfe64",
+    "notes":  "Otimizacoes pre-release (eliminadas leituras duplicadas em Cores, Mockup e eventos ocultos no DTF), abertura AberturaKroma blindada a 60 FPS, revisao de textos em Cores/Separacao (Juntar) e refino UX das sub-abas do Mockup."
 }
