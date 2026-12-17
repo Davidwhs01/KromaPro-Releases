@@ -1,10 +1,10 @@
 {
     "product":  "KromaPro",
     "channel":  "alpha",
-    "version":  "0.3.2",
-    "tag":  "v0.3.2-alpha",
-    "releasedAt":  "2026-12-17T13:46:58Z",
-    "downloadUrl":  "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.3.2-alpha/KromaPro_Alpha_v0.3.2.zip",
-    "sha256":  "dc8bf6145436963b3947eaa4e73b589b68d2b0e3c26a6dcc363d20506b5cfe64",
-    "notes":  "Otimizacoes pre-release (eliminadas leituras duplicadas em Cores, Mockup e eventos ocultos no DTF), abertura AberturaKroma blindada a 60 FPS, revisao de textos em Cores/Separacao (Juntar) e refino UX das sub-abas do Mockup."
+    "version":  "0.3.3",
+    "tag":  "v0.3.3-alpha",
+    "releasedAt":  "2026-12-17T18:39:03Z",
+    "downloadUrl":  "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.3.3-alpha/KromaPro_Alpha_v0.3.3.zip",
+    "sha256":  "fdaff3d474c5cd58de640fb1752094c5e13d59bb29cef7881faf196244725291",
+    "notes":  "Novo modulo Kroma Simulado (separacao simulada, CMYK, duotono e reticula analitica 1-bit ate 1200 DPI) com revisao de otimizacao: analise e geracao de chapas em paralelo, correcao de cores na Visualizacao Fusao, proporcao/DPI efetivo no Encolher Base, campos numericos sem travar digitacao e cancelamento de previa em aba oculta."
 }
