@@ -1,10 +1,10 @@
 {
     "product":  "KromaPro",
     "channel":  "alpha",
-    "version":  "0.3.3",
-    "tag":  "v0.3.3-alpha",
-    "releasedAt":  "2026-12-17T18:39:03Z",
-    "downloadUrl":  "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.3.3-alpha/KromaPro_Alpha_v0.3.3.zip",
-    "sha256":  "fdaff3d474c5cd58de640fb1752094c5e13d59bb29cef7881faf196244725291",
-    "notes":  "Novo modulo Kroma Simulado (separacao simulada, CMYK, duotono e reticula analitica 1-bit ate 1200 DPI) com revisao de otimizacao: analise e geracao de chapas em paralelo, correcao de cores na Visualizacao Fusao, proporcao/DPI efetivo no Encolher Base, campos numericos sem travar digitacao e cancelamento de previa em aba oculta."
+    "version":  "0.3.4",
+    "tag":  "v0.3.4-alpha",
+    "releasedAt":  "2026-12-17T21:30:02Z",
+    "downloadUrl":  "https://github.com/Davidwhs01/KromaPro-Releases/releases/download/v0.3.4-alpha/KromaPro_Alpha_v0.3.4.zip",
+    "sha256":  "617707c32c9368dd5c0e43d64e844b17708a5bc8cbb3c0ee2afffcc30f1ebbe8",
+    "notes":  "Kroma Simulado 10/10: motor 100% autoral (SimuladoSeparationEngine + KromaToneCurves), compensacao de ganho de ponto em prensa (0-24%), 4 marcas de registro vetoriais CMYK + legenda automatica agrupadas por fotolito e reticula analitica 1-bit."
 }
